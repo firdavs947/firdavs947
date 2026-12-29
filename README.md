@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-glass.svg" alt="Firdavs Khayrullaev — Software Developer" width="100%">
-
+<img src="./gemini-svg_1.svg" alt="Firdavs Khayrullaev — Software Developer" width="100%">
 <br>
 
 `Flutter` · `Dart` · `BLoC / Cubit` · `Firebase` · `Appwrite` · `Strapi` · `Mapbox`
@@ -25,5 +24,5 @@
 
 <div align="center">
   <br>
-  <img src="./assets/cat-glass.svg" alt="Animated cat in glass frame" width="240">
+<img src="./gemini-svg_2.svg" alt="Animated cat in glass frame" width="240">
 </div>
