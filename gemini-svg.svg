@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <defs>
+    <style>
+      .bg { fill: #090A0C; }
+      .stroke { fill: none; stroke: #F5F7FA; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .accent { fill: #00B86B; }
+      .pupil { fill: #090A0C; }
+      .eye-bg { fill: #F5F7FA; }
+      .look {
+        animation: lookAround 5s ease-in-out infinite;
+      }
+      .blink {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: blinkEyes 4.5s infinite;
+      }
+      @keyframes lookAround {
+        0%, 100% { transform: translate(0px, 0px); }
+        25%      { transform: translate(-4px, -1px); }
+        50%      { transform: translate(4px, 0px); }
+        75%      { transform: translate(0px, 2px); }
+      }
+      @keyframes blinkEyes {
+        0%, 92%, 100% { transform: scaleY(1); }
+        95%, 97%      { transform: scaleY(0.08); }
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" width="240" height="160" rx="18" />
+  <rect x="1" y="1" width="238" height="158" rx="17" fill="none" stroke="#F5F7FA" stroke-opacity="0.12" />
+
+  
+  <path class="stroke" d="M68 58 L58 24 L94 42" />
+  <path class="stroke" d="M172 58 L182 24 L146 42" />
+
+  
+  <path class="stroke" d="M56 86 C56 50, 84 38, 120 38 C156 38, 184 50, 184 86 C184 118, 158 134, 120 134 C82 134, 56 118, 56 86 Z" />
+
+  
+  <g class="blink">
+    <ellipse class="eye-bg" cx="94" cy="84" rx="14" ry="16" />
+    <ellipse class="eye-bg" cx="146" cy="84" rx="14" ry="16" />
+    <g class="look">
+      <circle class="pupil" cx="94" cy="85" r="6.5" />
+      <circle class="accent" cx="97" cy="82" r="2.2" />
+      <circle class="pupil" cx="146" cy="85" r="6.5" />
+      <circle class="accent" cx="149" cy="82" r="2.2" />
+    </g>
+  </g>
+
+  
+  <path class="accent" d="M115 101 L125 101 L120 107 Z" />
+  <path class="stroke" d="M120 107 C120 114, 111 117, 106 113" />
+  <path class="stroke" d="M120 107 C120 114, 129 117, 134 113" />
+
+  
+  <path class="stroke" stroke-width="2" stroke-opacity="0.7" d="M40 92 L66 95 M38 105 L65 104" />
+  <path class="stroke" stroke-width="2" stroke-opacity="0.7" d="M200 92 L174 95 M202 105 L175 104" />
+</svg>
