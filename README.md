@@ -1,57 +1,41 @@
-# Firdavs Khayrullaev
-### Software Developer · Flutter, Mobile UI Architecture & Full-Stack Integrations
+# Hey, I'm Firdavs
+**Software Developer** focused on Flutter, mobile UI craft, and full-stack integrations.
 
-Focused on building responsive cross-platform mobile applications with predictable state management, clean theme systems, media pipelines, and pragmatic performance tuning. Experienced in taking products from early prototypes and UI explorations to structured multi-screen apps backed by cloud services and headless CMSs.
-
----
-
-## Engineering Summary
-
-I design and implement mobile interfaces where visual polish does not come at the expense of frame stability. My work centers on:
-
-- **Adaptive Design Systems:** Building light and dark themes (`#090A0C` / `#F5F7FA`) with clear contrast boundaries, separated brand marks, and local-only theme persistence so user preferences stay fast and decoupled from remote profile schemas.
-- **Render & Scroll Performance:** Isolating heavy surfaces (maps, feeds, animated indicators) with `RepaintBoundary`, minimizing unnecessary blur passes, and keeping navigation transitions predictable.
-- **Full-Stack Mobile Integration:** Connecting Flutter clients to Firebase (Auth, Firestore, Crashlytics), Appwrite, Strapi REST APIs, and media delivery pipelines (Cloudinary, ImageKit).
-- **Build & Release Hygiene:** Managing platform-specific configurations, adaptive icons, environment-based secrets, and automated repository workflows.
+I like building apps that feel calm, fast, and genuinely pleasant to come back to every day. For me, good engineering isn't just making a screen render — it's getting the rhythm right: clean dark and light surfaces (`#090A0C` / `#F5F7FA`), predictable navigation, subtle motion that actually communicates state, and keeping local preferences local instead of bloating backend schemas.
 
 ---
 
-## Featured Projects
+## What I'm Good At
 
-### 1. Auto Hub — Multi-Role Automotive & EV Application
-A Flutter application structured around role-based workflows, map exploration, and automotive service discovery.
-
-- **Theming & Brand Assets:** Implemented adaptive light/dark palettes with strict local storage for theme selection, avoiding remote user-profile bloat.
-- **UI & Navigation:** Refined bottom navigation indicators, surface contrast across cards and sheets, and native Android/iOS icon setup.
-- **Map Reliability:** Focused on clean tile/overlay configuration, fallback backgrounds, and cluster readability without visual clutter.
-
-### 2. Setlog — Social Photo & Audio Feed
-A social mobile client centered on expressive media posts and interactive threads.
-
-- **Content & Media:** Supports photo-paired music posts, reaction animations, and threaded comments with photos and GIFs.
-- **Infrastructure:** Integrated Firebase authentication and database layers alongside ImageKit for media handling.
-
-### 3. Sumday — Wishlist & Savings Goal Planner
-A practical budgeting and goal-tracking app focused on realistic purchase horizons.
-
-- **Planning Logic:** Calculates target timelines from daily, weekly, or monthly income inputs.
-- **Records & Pricing:** Combines receipt uploads with catalog/listing price tracking to keep targets grounded.
+- **Flutter & Cross-Platform Apps:** Structuring multi-screen apps in Dart and Flutter, working with BLoC / Cubit and Provider, separating UI from state, and keeping feature modules maintainable as they grow.
+- **Themes, Surfaces & Polish:** Designing adaptive light/dark palettes, tuning contrast across cards and bottom sheets, fixing bottom navigation indicators, separating brand marks cleanly, and setting up native Android/iOS icons.
+- **Motion & Frame Stability:** Custom animations, glass-inspired surfaces, isolating heavy layers with `RepaintBoundary`, cutting down unnecessary blur passes, and hunting down stutters before they reach users.
+- **Full-Stack & Media Pipelines:** Connecting clients to Firebase (Auth, Firestore, Crashlytics), Appwrite, Strapi REST APIs, and media delivery flows with Cloudinary and ImageKit.
+- **Maps & Real-World UX:** Working with map layers, tile sources, clustering readability, fallback states, and practical everyday features rather than over-engineered demos.
+- **Debugging & Environment Setup:** Sorting out SDK/IDE quirks, device debugging, build configurations, and keeping repos tidy with Git and GitHub Actions.
 
 ---
 
-## Technical Stack
+## Projects I've Been Shaping
 
-| Category | Technologies & Practices |
-| :--- | :--- |
-| **Frameworks & Languages** | Flutter, Dart, SQL / REST APIs |
-| **State & Architecture** | BLoC / Cubit, Provider, feature-first modularization, local persistence |
-| **Backend & BaaS** | Firebase (Auth, Firestore, Crashlytics), Appwrite, Strapi |
-| **Media & Maps** | Cloudinary, ImageKit, Mapbox, custom motion & `RepaintBoundary` |
-| **Tooling & Workflow** | VS Code, Android Studio, Git, GitHub Actions, AI-assisted code review |
+- **Auto Hub** — A multi-role automotive and EV app centered on map exploration, service discovery, strict local-only theme persistence (no remote user-profile bloat), clean brand marks, and native platform icons.
+- **Setlog** — A social Flutter app built around photo-and-music posts, expressive reaction motion, and threaded comments with photos and GIFs, backed by Firebase and ImageKit.
+- **Sumday** — A savings-goal and wishlist planner that turns daily, weekly, or monthly income rhythms, receipt uploads, and catalog/listing price tracking into realistic timelines.
+- **Prototypes & Side Experiments** — Banking/card UI explorations with Strapi, expense/audio utilities, and small visual studies where I test transitions and layout ideas.
 
 ---
 
-## Languages & Background
+## Languages
 
-- **Languages:** Russian (native), Uzbek (fluent), English (working proficiency), Chinese (HSK 4 preparation).
-- **Focus Areas:** Cross-platform mobile engineering, UI systems, API integration, and maintainable release workflows.
+- **Russian** — native; comfortable writing technical notes, explaining trade-offs, and thinking through product details.
+- **Uzbek** — fluent; natural for everyday context, local product nuances, and communication.
+- **English** — working proficiency; read docs, changelogs, and engineering discussions daily, and write code/UI copy comfortably.
+- **Chinese** — actively studying with HSK 4 (3.0) in mind; building vocabulary through lessons and real-world automotive/tech talks.
+
+---
+
+## How I Work & Everyday Stack
+
+Outside of coding, I pick up a lot of visual and product intuition from automotive design, hardware reviews, games, and music — paying attention to pacing, sound cues, and how interfaces behave under pressure.
+
+`Flutter` · `Dart` · `BLoC / Cubit` · `Provider` · `Firebase` · `Appwrite` · `Strapi` · `Mapbox` · `Cloudinary` · `ImageKit` · `VS Code` · `Android Studio` · `Git` · `GitHub Actions`
