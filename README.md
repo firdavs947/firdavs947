@@ -35,5 +35,5 @@
 ### Languages
 `Russian` · `Uzbek` · `English` · `Chinese (HSK 4 prep)`
 <div align="center">
-  <img src="./assets/cat-animated.svg" alt="Animated cat" width="240">
+<img src="./gemini-svg.svg" alt="Animated cat" width="240">
 </div>
