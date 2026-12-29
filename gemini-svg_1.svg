@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <defs>
+    <linearGradient id="catGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141922" />
+      <stop offset="100%" stop-color="#0B0D11" />
+    </linearGradient>
+    <style>
+      .stroke { fill: none; stroke: #F5F7FA; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+      .soft { fill: none; stroke: #F5F7FA; stroke-opacity: 0.45; stroke-width: 1.8; stroke-linecap: round; }
+      .eye-bg { fill: #E9EEF5; }
+      .pupil { fill: #090A0C; }
+      .glint { fill: #FFFFFF; }
+      .look { animation: look 5.5s ease-in-out infinite; }
+      .blink {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: blink 4.8s infinite;
+      }
+      @keyframes look {
+        0%, 100% { transform: translate(0, 0); }
+        25%      { transform: translate(-4px, -1px); }
+        50%      { transform: translate(4px, 0); }
+        75%      { transform: translate(0, 2px); }
+      }
+      @keyframes blink {
+        0%, 92%, 100% { transform: scaleY(1); }
+        95%, 97%      { transform: scaleY(0.08); }
+      }
+    </style>
+  </defs>
+
+  <rect width="240" height="160" rx="20" fill="url(#catGlass)" />
+  <rect x="1" y="1" width="238" height="158" rx="19" fill="none" stroke="#F5F7FA" stroke-opacity="0.16" />
+
+  
+  <path class="stroke" d="M68 60 L58 26 L94 44" />
+  <path class="stroke" d="M172 60 L182 26 L146 44" />
+
+  
+  <path class="stroke" d="M56 87 C56 52, 84 40, 120 40 C156 40, 184 52, 184 87 C184 118, 158 134, 120 134 C82 134, 56 118, 56 87 Z" />
+
+  
+  <g class="blink">
+    <ellipse class="eye-bg" cx="94" cy="85" rx="13.5" ry="15.5" />
+    <ellipse class="eye-bg" cx="146" cy="85" rx="13.5" ry="15.5" />
+    <g class="look">
+      <circle class="pupil" cx="94" cy="86" r="6" />
+      <circle class="glint" cx="96.5" cy="83" r="2" />
+      <circle class="pupil" cx="146" cy="86" r="6" />
+      <circle class="glint" cx="148.5" cy="83" r="2" />
+    </g>
+  </g>
+
+  
+  <path class="soft" d="M116 102 L124 102 L120 107 Z" />
+  <path class="stroke" d="M120 107 C120 113, 112 116, 107 113" />
+  <path class="stroke" d="M120 107 C120 113, 128 116, 133 113" />
+
+  
+  <path class="soft" d="M40 92 L65 95 M39 105 L64 104" />
+  <path class="soft" d="M200 92 L175 95 M201 105 L176 104" />
+</svg>
