@@ -1,28 +1,36 @@
-<!-- Adaptive banner for GitHub light/dark mode (SVG without heavy GIFs) -->
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="Software Developer" src="./assets/banner-light.svg" width="100%">
+  <img src="./assets/banner-light.svg" alt="Firdavs — Software Developer" width="100%">
 </picture>
 
-# Hi, I'm Firdavs 👋
-**Software Developer** · Focused on Flutter mobile apps, UI animations, adaptive themes, and full-stack integrations.
+# Firdavs Khayrullaev
+**Software Developer** · Flutter, Mobile UI & Full-Stack Integrations
 
-- 📱 **Stack:** Flutter, Dart, BLoC / Cubit, Provider, Firebase (Auth, Firestore, Crashlytics), Appwrite, Strapi
-- 🎨 **Visuals & Media:** custom animations, glass/Liquid Glass surfaces, `RepaintBoundary`, Cloudinary, ImageKit, Mapbox
-- 🌐 **Languages:** Russian, Uzbek, English, Chinese (preparing for HSK 4)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](https://dart.dev)
+[![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)](https://firebase.google.com)
+[![GitHub](https://img.shields.io/badge/GitHub-firdavs947-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/firdavs947)
 
-## Featured Projects
+</div>
 
-### 🚗 Auto Hub (Multi-Role EV & Auto App)
-Multi-role automotive and EV application featuring adaptive light/dark themes (`#090A0C` / `#F5F7FA`), local-only theme persistence (no remote user-profile bloat), separated brand marks (`BrandLogo`), and native Android/iOS adaptive icons.
+---
 
-### 📸 Setlog
-Social Flutter app centered on photo-and-music posts, custom navigation, reaction animations, threaded comments (with photos and GIFs), Firebase, and ImageKit media storage.
+### Core Stack
+| Layer | Tools |
+| :--- | :--- |
+| **Mobile & UI** | Flutter, Dart, BLoC / Cubit, Provider, custom motion, `RepaintBoundary` |
+| **Backend & Media** | Firebase (Auth, Firestore, Crashlytics), Appwrite, Strapi, Cloudinary, ImageKit |
+| **Maps & Tooling** | Mapbox, VS Code, Android Studio, GitHub Actions |
 
-### 🎯 Sumday
-Wishlist and savings-goal app that calculates target timelines from daily, weekly, or monthly income, paired with receipt uploads and catalog price lookups.
+### Featured Projects
 
-## Recent Activity (auto-updated)
-<!-- ACTIVITY:START -->
-- Updated daily via GitHub Actions
-<!-- ACTIVITY:END -->
+| Project | Focus | Highlights |
+| :--- | :--- | :--- |
+| **Auto Hub** | EV & Auto App | Adaptive light/dark theme (`#090A0C` / `#F5F7FA`), local-only theme state, `BrandLogo`, native Android/iOS icons |
+| **Setlog** | Social Feed | Photo + music posts, reaction animations, threaded comments with media, Firebase + ImageKit |
+| **Sumday** | Savings Goals | Income-based timelines, receipt uploads, catalog price tracking |
+
+### Languages
+`Russian` · `Uzbek` · `English` · `Chinese (HSK 4 prep)`
